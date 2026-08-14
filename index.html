@@ -408,15 +408,15 @@ const PROLOGUE = [
 "工房の床に、星のケーキが倒れていた。\n3段のスポンジは無残にくずれ、生クリームは床いちめんに飛び散り、\nてっぺんには——**銀色のナイフが、ふかぶかと突き立てられていた。**",
 "窓ガラスは割られ、床にはあやしい車輪のあと。\nドアの鍵は、内側からかかったままだった。",
 "ケーキは、ころされた。",
-"星まつりの開幕は、今日の18時。作り直しには、どんなに急いでも6時間かかる。\nモグラ町長は、街いちばんの俊足で祭りの会計係でもあるジュリと、街いちばんの発明家リョウに頭を下げた。",
+"星まつりの開幕は、今日の18時。作り直しには、どんなに急いでも6時間かかる。\nモグラ町長は、街いちばんの俊足で祭りの会計係でもあるジュリと、街いちばんの発明家リョウセイに頭を下げた。",
 "「おねがいだ、ふたりとも。**お昼の12時までに**、犯人と、なぜこんなことをしたのかを突き止めてくれ。\n理由がわからないまま作り直しても、また同じことが起きるかもしれん。\n星まつりを——この街のいちばん大切な夜を、守ってくれ」",
-"ただし、町のみんなはこうも噂している。\n「昨日のまよなか、現場のちかくで見かけたのは……ジュリとリョウ、あんたたちだったって話じゃないか」",
+"ただし、町のみんなはこうも噂している。\n「昨日のまよなか、現場のちかくで見かけたのは……ジュリとリョウセイ、あんたたちだったって話じゃないか」",
 "そう。探偵のふたりは、同時に、容疑者でもある。"
 ];
 
 const PEOPLE = [
-  {name:"ジュリ", desc:"チーターの女の子。街役場のうらかた係＆星まつりの会計係。街いちばんの俊足で、街いちばんの前向き。あまいものに目がない。", icon:"juri"},
-  {name:"リョウ", desc:"カエルの発明家。ちょっとぬけてるが腕はたしか。最新作は自動おとどけマシン「はこべるくん3号」。", icon:"ryo"},
+  {name:"ジュリ", desc:"チーターのおねえさん。街役場のうらかた係＆星まつりの会計係。街いちばんの俊足で、街いちばんの前向き。あまいものに目がない。", icon:"juri"},
+  {name:"リョウセイ", desc:"カエルの発明家。ちょっとぬけてるが腕はたしか。最新作は自動おとどけマシン「はこべるくん3号」。", icon:"ryo"},
   {name:"ムッシュ・テディ", desc:"クマのパティシエ。洋菓子店〈エトワール〉店主。星のケーキに3か月を捧げた。ここ3日は徹夜つづきで、ずっと鼻声だった。", icon:"teddy"},
   {name:"チュー太", desc:"ネズミの見習いパティシエ。〈エトワール〉の屋根裏に住みこみ中。こわがりで、推理小説が大すき。", icon:"chuta"},
   {name:"ラパン", desc:"ウサギの郵便屋さん。毎朝だれよりも早く街をかけまわる。最近なぜか、ジュリの前でだけ挙動があやしい。", icon:"lapin"},
@@ -427,7 +427,7 @@ const PEOPLE = [
 const HANDOUT = {
   juri:{
     name:"ジュリ",
-    iam:["ジュリ。チーターの女の子。街役場のうらかた係で、今年は星まつりの会計係。\nはでな仕事じゃない。でも、あなたの帳簿は街いちばん正確で、あなたはその仕事がちょっと誇らしい。\n足の速さと、切りかえの速さには自信あり。ころんでも3秒で立ち上がるのがモットー。"],
+    iam:["ジュリ。チーターのおねえさん。街役場のうらかた係で、今年は星まつりの会計係。\nはでな仕事じゃない。でも、あなたの帳簿は街いちばん正確で、あなたはその仕事がちょっと誇らしい。\n足の速さと、切りかえの速さには自信あり。ころんでも3秒で立ち上がるのがモットー。"],
     open:[
       "祭りの会計係として、材料の納品記録をぜんぶ帳簿につけていること",
       "倉庫と工房をつなぐ「連絡ドア」の鍵と、倉庫の外扉の鍵を、会計係として預かっていること",
@@ -447,12 +447,12 @@ const HANDOUT = {
     mission:[
       {stars:2, text:"真犯人を当てる"},
       {stars:1, text:"「いちごの件」を、隠しとおすのではなく、**ここだ！というタイミングでじぶんの口から告白する**"},
-      {stars:1, text:"リョウが隠していることを見抜く"}
+      {stars:1, text:"リョウセイが隠していることを見抜く"}
     ]
   },
   ryo:{
-    name:"リョウ",
-    iam:["リョウ。カエルの発明家。工房兼自宅は〈エトワール〉の2軒となり。\n発明品は9割うまく動かないが、残り1割で街のくらしをちょっと便利にしてきた。\n最新作は自動おとどけマシン「はこべるくん3号」。……3号ということは、1号と2号がどうなったかは聞かないでほしい。"],
+    name:"リョウセイ",
+    iam:["リョウセイ。カエルの発明家。工房兼自宅は〈エトワール〉の2軒となり。\n発明品は9割うまく動かないが、残り1割で街のくらしをちょっと便利にしてきた。\n最新作は自動おとどけマシン「はこべるくん3号」。……3号ということは、1号と2号がどうなったかは聞かないでほしい。"],
     open:[
       "発明家であること。「はこべるくん3号」を開発中なこと",
       "昨夜は遅くまで工房で作業していたこと"
@@ -473,7 +473,80 @@ const HANDOUT = {
       {stars:1, text:"誕生日の秘密を、チョコプレートの中身が明らかになるまで守りきる"},
       {stars:1, text:"ジュリが隠していることを見抜く"}
     ]
+  },
+  // ---- 立会人（3〜5人プレイ用・§4.5正本） ----
+  teddy:{
+    name:"ムッシュ・テディ",
+    isWitness:true,
+    iam:["あなたはクマのパティシエ。星のケーキに3か月を捧げた。今朝、その亡骸を発見した張本人。\n悲しみは深い。でも、犯人さがしには協力する。"],
+    open:["23:30に鍵をかけ、補聴器を外してねむったこと。合鍵は寝室で無事だったこと。連絡ドアと倉庫外扉の施錠を今朝確認したこと。"],
+    secrets:[
+      {title:"ひみつ①", body:["ここ数日、徹夜と鼻かぜで**味がようわからなかった**。プロとして恥ずかしくて、聞かれるまで言いたくない。"]},
+      {title:"ひみつ②", body:["星まつりは**ジュリの誕生日会**で、プレートに彼女の名前を仕込んだ。ジュリにはぜったい言わない（プレートの中身が明らかになるまで）。"]}
+    ],
+    worry:null,
+    acting:"大きくて不器用で、涙もろく。「3か月……」とつぶやいてよい。",
+    mission:[
+      {stars:1, text:"ひみつ①を、カード⑩（つぼ）が開くまで自分から言わない"},
+      {stars:1, text:"真犯人に投票する"}
+    ]
+  },
+  lapin:{
+    name:"ラパン",
+    isWitness:true,
+    iam:["あなたはウサギの郵便屋さん。昨夜、まよなかに現場のちかくにいた。理由はぜったいに言えない。"],
+    open:["00:10ごろ「ガシャン！」という大きな音を一度だけ聞いたこと。その前はしずかだったこと。役場のほうへ走る足音とすれちがったこと。"],
+    secrets:[
+      {title:"ひみつ", body:["ジュリのポストに1年間、毎週手紙をとどけてきた「ホシノシタ」はあなた。昨夜もそのために外にいた。**これは墓場までもっていくつもり**（でも、もし最後まで隠しきれたら……いつか、じかに渡したい）。"]}
+    ],
+    worry:null,
+    acting:"ジュリに話しかけられるとどもる。「な、なんでもないです！」が口ぐせ。",
+    mission:[
+      {stars:1, text:"ひみつを最後（エピローグ）まで隠しきる"},
+      {stars:1, text:"真犯人に投票する"}
+    ]
+  },
+  owl:{
+    name:"マダム・フクロウ",
+    isWitness:true,
+    iam:["あなたは引退した伝説のパティシエ。昨夜はショールを編みながら、ぜんぶ見ていた。"],
+    open:["カード⑥（あなたの証言）に書いてあることぜんぶ。ただし**カード⑥が開くまでは、聞かれたことにしか答えない**。"],
+    secrets:[
+      {title:"ひみつ①", body:["見て見ぬふりをした理由——「チュー太の推理小説ごっこだと思った」。ちょっと気まずい。"]},
+      {title:"ひみつ②", body:["編んでいたショールは、**ジュリへの誕生日プレゼント**。星まつりの正体も知っている。ジュリには言わない。"]}
+    ],
+    worry:null,
+    acting:"皮肉屋で、ことばはとげとげ、でも根はやさしい。「〜だねえ」口調。",
+    mission:[
+      {stars:1, text:"目撃情報をカード⑥より前にぜんぶしゃべらない"},
+      {stars:1, text:"真犯人に投票する"}
+    ]
   }
+};
+
+// 立会人モード説明（§4.5正本）
+const WITNESS_INTRO = [
+"このゲームの探偵はジュリとリョウセイのふたり。\n3人め以降は**立会人**——現場に呼ばれた街の関係者として参加する。\n立会人は、自分のキャラの証言が開いたとき**本人として声に出して演じる**。質問されたら、ハンドアウトの範囲で答える（ひみつはかくしてよい）。そして最後は、立会人も**犯人に投票する**。\n立会人キャラ：ムッシュ・テディ／ラパン／マダム・フクロウ（チュー太とモグラ町長はえらべない）。"
+];
+const WITNESS_FLOW_NOTES = [
+"証言カード（⑥・ラパン証言・テディ証言）が開いたら、その役の立会人が**声に出して読む**。",
+"投票は全員がじぶんの端末で行う。",
+"立会人の☆はエンディングで「名誉スター」として個別表彰（称号の判定はジュリ＋リョウセイの☆合計のまま）。"
+];
+// 立会人ミッション（§11正本）
+const WITNESS_MISSIONS = {
+  teddy: [
+    {stars:1, text:"ひみつ①（味がわからなかった）をカード⑩が開くまで自分から言わなかった？"},
+    {stars:1, text:"真犯人（チュー太）に投票できた？"}
+  ],
+  lapin: [
+    {stars:1, text:"ホシノシタの正体をエピローグまで隠しきれた？"},
+    {stars:1, text:"真犯人（チュー太）に投票できた？"}
+  ],
+  owl: [
+    {stars:1, text:"目撃情報をカード⑥より前にぜんぶしゃべらなかった？"},
+    {stars:1, text:"真犯人（チュー太）に投票できた？"}
+  ]
 };
 
 // カード全12枚＋証言2件
@@ -484,7 +557,7 @@ const CARDS = {
     {id:3, title:"割れた窓", body:"ガラスの破片は工房の内側に散らばっている（外から割られた）。ただし、よく見ると——**大きな破片のいくつかが、飛び散ったクリームの「上」に乗っている。**", tane:"クリームが飛び散ったのと、窓が割れたの、先はどっち？"},
     {id:4, title:"3つの出入口", body:"正面ドアの鍵は内側からかかっていた。合鍵はテディが2階の寝室に保管（無事を確認）。倉庫とつながる連絡ドア、倉庫の外扉も、発見時どちらも施錠されていた（テディ確認済み）。この2つの鍵は、祭りの会計係が管理している。", tane:"じゃあ犯人は、どこから入ってどこから出た？"},
     {id:5, title:"アリの行列", body:"ふしぎなことに、アリたちは残骸の**いちごのまわりにだけ**行列を作っている。床いちめんの生クリームには——**1匹も、近づいていない。** 店の外にこぼれた砂糖には、ちゃんと行列ができているのに。アリさんたちは正直もの。", tane:"アリが見向きもしないクリームって、どんなクリーム？"},
-    {id:6, title:"マダム・フクロウの証言", body:"「昨夜はショールを編んでて、ずっと起きてたよ。工房は常夜灯がついてたからね、よく見えたのさ。\n00:05ごろ、窓のむこうで**だれかの影**がうごいた。暗くてだれかまではわからなかったが、**ナイフのようなものが、きらりと光った**。\n00:12ごろには、**リョウが割れた窓からなにかをかかえて逃げていく**のも見たね。\n……なんで知らせなかったって？ チュー太が夜食のついでに推理小説ごっこでもしてるんだと思ったのさ。リョウの発明騒ぎも、今にはじまったことじゃないしね。まさか本物の事件とはねえ。\nああそれと、テディはここ3日徹夜つづきで、ずーっと鼻声だった。心配してたんだよ」", tane:"00:05の影と、00:12のリョウ。2つはおなじ人物？"}
+    {id:6, title:"マダム・フクロウの証言", body:"「昨夜はショールを編んでて、ずっと起きてたよ。工房は常夜灯がついてたからね、よく見えたのさ。\n00:05ごろ、窓のむこうで**だれかの影**がうごいた。暗くてだれかまではわからなかったが、**ナイフのようなものが、きらりと光った**。\n00:12ごろには、**リョウセイが割れた窓からなにかをかかえて逃げていく**のも見たね。\n……なんで知らせなかったって？ チュー太が夜食のついでに推理小説ごっこでもしてるんだと思ったのさ。リョウセイの発明騒ぎも、今にはじまったことじゃないしね。まさか本物の事件とはねえ。\nああそれと、テディはここ3日徹夜つづきで、ずーっと鼻声だった。心配してたんだよ」", tane:"00:05の影と、00:12のリョウセイ。2つはおなじ人物？", witnessCue:true}
   ],
   mid:[
     {id:7, title:"ゴミ箱の焦げたチョコ文字", body:"店のゴミ箱から、焦げたチョコで文字の練習をした紙のたば。「JU…」「JURI…?」——**おなじ名前を、何十回も、だんだん上手に。** 最初のほうの字は、おせじにも上手とは言えない。", tane:"この名前……ねらいは、まさか。"},
@@ -497,8 +570,8 @@ const CARDS = {
     {id:12, title:"屋根裏へつづく足あと", body:"クリームの上に、**ちいさな足あと**。点々と、屋根裏への階段までつづいている。屋根裏はチュー太の部屋。ベッドのよこには推理小説が山づみで、いちばん上の1冊は『ま夜中の晩さん会』——**「外部犯にみせかけるトリック」の名作**だ。しおりは、ちょうどその章に挟まっていた。", tane:"00:05にフクロウが見た影の「正体」、決められる？"}
   ],
   testimony:[
-    {id:"t1", title:"ラパンの証言", body:"「ぼ、ぼくは昨夜00:00すぎ、あのあたりに……い、いましたけど！べつに、あやしいことはなにも！\n……音？そういえば、ガシャン！というすごい音は**00:10ごろに一度だけ**聞きました。その前は、しずかなもんでしたよ。\nあ、あと、ポストのほうへ歩いてるとちゅう、**役場のほうへ矢のようにかけていく足音**とすれちがいました。あの速さは、たぶん……い、いえ、なんでもないです！\nな、なんでそんな時間にあそこにいたかは……ちょっと、言えません！」", tane:"ラパンが「言えない」こと、事件と関係あると思う？"},
-    {id:"t2", title:"ムッシュ・テディの証言", body:"「わたしは23:30に鍵をかけて、補聴器を外してねむった。なにも聞いておらん……。\n納品の受け取りと、つぼへの詰めかえは、あの子の……チュー太の仕事でな。よく働いてくれとるよ。\n3か月だぞ。3か月、あの子のために……いや、街のために焼いたんだ。\n味見？したとも。完璧だった……はずだ。ここ数日、徹夜で舌がバカになっとって、鼻もつまって、その……じつは、ずっと味がようわからんかった。レシピ通りだから、完璧なはずなんだ……」", tane:"「あの子のために」……言いかけたの、聞こえた？"}
+    {id:"t1", title:"ラパンの証言", body:"「ぼ、ぼくは昨夜00:00すぎ、あのあたりに……い、いましたけど！べつに、あやしいことはなにも！\n……音？そういえば、ガシャン！というすごい音は**00:10ごろに一度だけ**聞きました。その前は、しずかなもんでしたよ。\nあ、あと、ポストのほうへ歩いてるとちゅう、**役場のほうへ矢のようにかけていく足音**とすれちがいました。あの速さは、たぶん……い、いえ、なんでもないです！\nな、なんでそんな時間にあそこにいたかは……ちょっと、言えません！」", tane:"ラパンが「言えない」こと、事件と関係あると思う？", witnessCue:true},
+    {id:"t2", title:"ムッシュ・テディの証言", body:"「わたしは23:30に鍵をかけて、補聴器を外してねむった。なにも聞いておらん……。\n納品の受け取りと、つぼへの詰めかえは、あの子の……チュー太の仕事でな。よく働いてくれとるよ。\n3か月だぞ。3か月、あの子のために……いや、街のために焼いたんだ。\n味見？したとも。完璧だった……はずだ。ここ数日、徹夜で舌がバカになっとって、鼻もつまって、その……じつは、ずっと味がようわからんかった。レシピ通りだから、完璧なはずなんだ……」", tane:"「あの子のために」……言いかけたの、聞こえた？", witnessCue:true}
   ]
 };
 
@@ -515,7 +588,7 @@ const VOTE_CHOICES = [
   {key:"lapin", name:"ラパン", icon:"lapin"},
   {key:"owl", name:"マダム・フクロウ", icon:"owl"},
   {key:"juri", name:"ジュリ（相手）", icon:"juri"},
-  {key:"ryo", name:"リョウ（相手）", icon:"ryo"}
+  {key:"ryo", name:"リョウセイ（相手）", icon:"ryo"}
 ];
 
 const QUESTIONS = [
@@ -535,8 +608,8 @@ const ANSWER = {
   ch2:{title:"第2章 どうやって", body:[
     "00:03。チュー太は、いつもの夜食におりてきた。\nシンクにのこったクリームのボウルを、ぺろり。\n——**しょっぱい。**\nまさか、と思って、ケーキのうしろ側をひとさじ。\n**クリームぜんぶが、塩あじだった。**",
     "犯人はチュー太。でも、じつは「事件」そのものが、チュー太の作りものだった。\nかれは愛読書『ま夜中の晩さん会』の手口をまねて、**外部犯のしわざに見せかけた**。\n店のナイフを使ったのは、こわがりのかれが、まよなかに外へ出られなかったから。\nキャスターつきのワゴンに体当たりして、ケーキを**そっと寝かせるように**倒した。\n——スポンジとクリームのケーキは、倒れるとき「ぼふっ」としか鳴らない。ガシャン！と鳴るのは、ガラスだけ。",
-    "仕上げに窓を割ろうと、ふるえながら金づちを探していた、そのとき。\n**ほんものの「ガシャン！」が来た。**\nリョウの「はこべるくん3号」が、裏口をまちがえて窓に突っこんできたのだ。\nチュー太は「か、神さまが手伝ってくれた……」と思い、粉袋のかげにかくれて震えた。\nそのあと窓から入ってきたリョウが、3号と積み荷をかかえて逃げていくのを、かれはずっと見ていた。",
-    "だから——リョウ。きみの3号は、ケーキをころしていない。\n3号がしたのは、窓ガラス1枚と、はでな登場だけ。",
+    "仕上げに窓を割ろうと、ふるえながら金づちを探していた、そのとき。\n**ほんものの「ガシャン！」が来た。**\nリョウセイの「はこべるくん3号」が、裏口をまちがえて窓に突っこんできたのだ。\nチュー太は「か、神さまが手伝ってくれた……」と思い、粉袋のかげにかくれて震えた。\nそのあと窓から入ってきたリョウセイが、3号と積み荷をかかえて逃げていくのを、かれはずっと見ていた。",
+    "だから——リョウセイ。きみの3号は、ケーキをころしていない。\n3号がしたのは、窓ガラス1枚と、はでな登場だけ。",
     "そしてジュリ。残骸のいちごが23個しかなかった件は……\nまあ、それは、本人の口からどうぞ。"
   ]},
   ch3:{title:"第3章 なぜ", body:[
@@ -553,8 +626,8 @@ const ANSWER = {
     ["前夜 23:45","ジュリ、帳簿返却のため入室。いちご1個を丸のみ。鍵をかけて退出"],
     ["当日 00:03","チュー太、夜食でクリームの塩に気づく"],
     ["当日 00:05","チュー太、ワゴンごとケーキを倒しナイフを立てる（外部犯の偽装）"],
-    ["当日 00:10","リョウの3号が窓に激突（ガラスがクリームの上に降る）"],
-    ["当日 00:12","リョウ、3号とキャンドルの箱を回収して逃走"],
+    ["当日 00:10","リョウセイの3号が窓に激突（ガラスがクリームの上に降る）"],
+    ["当日 00:12","リョウセイ、3号とキャンドルの箱を回収して逃走"],
     ["当日 07:00","テディが発見。事件に"]
   ],
   faq:[
@@ -571,12 +644,12 @@ const EPILOGUE = [
 "真相を聞いたチュー太は、ひげをふるわせて泣いた。\n「ごめんなさい……ごめんなさい……！ぼく、こわくて……でも、しょっぱいケーキをジュリ姉の……みんなの祭りに出すなんて、どうしてもできなくて……！」",
 "しばらくだまっていたテディは、大きな手のひらで、ちいさな弟子の頭をそっとなでた。\n「……味の異変にいちばんに気づいたのは、おまえだった。それはパティシエの舌だ。\nやりかたは、まちがえたがな。——さあ、泣くのはあとだ。**時間がない。焼くぞ。**」",
 "そこからの、ほしふる街ときたら。",
-"まずはチュー太が、まっさきに「さとう」のつぼの中身を入れかえた。今度は3回なめて確認した。\nフクロウは30年ぶりにエプロンをしめ、ラパンは街じゅうから卵と小麦粉をあつめて走り、\nリョウは「はこべるくん3号」を改造してオーブンの熱風で泡立て器をまわし（今回はうまくいった）、\nジュリは材料の在庫と時間を帳簿ではじいて、完ぺきな作業スケジュールを組んだ。\n——裏方の仕事が、街をうごかした。",
+"まずはチュー太が、まっさきに「さとう」のつぼの中身を入れかえた。今度は3回なめて確認した。\nフクロウは30年ぶりにエプロンをしめ、ラパンは街じゅうから卵と小麦粉をあつめて走り、\nリョウセイは「はこべるくん3号」を改造してオーブンの熱風で泡立て器をまわし（今回はうまくいった）、\nジュリは材料の在庫と時間を帳簿ではじいて、完ぺきな作業スケジュールを組んだ。\n——裏方の仕事が、街をうごかした。",
 "そして18時。星まつり、開幕。",
-"広場のまんなかに、朝よりもっと大きな星のケーキ。\nいちごは、25個のっていた。「1個は、つまみぐい用だ」と、テディはジュリのほうを見ないで言った。\nリョウのキャンドルに火がともり、テディが、こんどは割れていないチョコプレートをそっとのせる。",
+"広場のまんなかに、朝よりもっと大きな星のケーキ。\nいちごは、25個のっていた。「1個は、つまみぐい用だ」と、テディはジュリのほうを見ないで言った。\nリョウセイのキャンドルに火がともり、テディが、こんどは割れていないチョコプレートをそっとのせる。",
 "『HAPPY BIRTHDAY JURI』",
 "「「「ジュリ、おたんじょうびおめでとう！！」」」",
-"ぽかんとするジュリに、モグラ町長が笑う。\n「今年の星まつりはな、最初からぜんぶ、きみの誕生日会なんじゃよ。言い出しっぺは——リョウくんじゃがな」",
+"ぽかんとするジュリに、モグラ町長が笑う。\n「今年の星まつりはな、最初からぜんぶ、きみの誕生日会なんじゃよ。言い出しっぺは——リョウセイくんじゃがな」",
 "流れ星が、ひとつ、ふたつ、みっつ。",
 "そのとき、人ごみをかきわけて、耳まで真っ赤なウサギがやってきた。\nラパンは、ふるえる手で1通の手紙をさしだす。切手も、消印もない手紙を。",
 "「い、いつもは、ポストに入れてました。ホシノシタです。ぼくです。\n……51通、ぜんぶ、ぼくです。52通めは、その、じかに渡したくて。\nこ、こんど……2人で、お茶でも、どうですか……！」",
@@ -598,8 +671,8 @@ const LETTER = {
 const MISSIONS = {
   juri:[
     {stars:2, text:"真犯人（チュー太）に投票できた？"},
-    {stars:1, text:"いちごの件を、**カード⑪（いちご23個）が開く前、またはリョウに指摘される前に**、じぶんの口から告白できた？（追いつめられてからの白状はノーカウント。ただしそれも、それでよし）"},
-    {stars:1, text:"リョウの「3号の暴走」を見抜けた？（プレートで明かされる誕生日の秘密はノーカウント）"}
+    {stars:1, text:"いちごの件を、**カード⑪（いちご23個）が開く前、またはリョウセイに指摘される前に**、じぶんの口から告白できた？（追いつめられてからの白状はノーカウント。ただしそれも、それでよし）"},
+    {stars:1, text:"リョウセイの「3号の暴走」を見抜けた？（プレートで明かされる誕生日の秘密はノーカウント）"}
   ],
   ryo:[
     {stars:2, text:"真犯人（チュー太）に投票できた？（真相を知って遊んだ場合：ジュリが自力でたどり着けるよう、答えを言わずに導けた？）"},
@@ -659,11 +732,11 @@ const STORAGE_KEY = "mayonaka-cake-v1";
 
 function defaultState(){
   return {
-    character: null,           // 'juri' | 'ryo'
+    character: null,           // 'juri' | 'ryo' | 'teddy' | 'lapin' | 'owl'（立会人）
     phase: 0,                  // 現在の最先端フェーズ
     viewPhase: 0,               // 現在表示中フェーズ（過去閲覧用）
     handoutRead: false,
-    secretsOpened: { juri:[false,false], ryo:[false,false] },
+    secretsOpened: { juri:[false,false], ryo:[false,false], teddy:[false,false], lapin:[false], owl:[false,false] },
     p1Opened: [],
     p1TimerStartedAt: null, p1TimerPausedAt: null, p1TimerPausedTotal: 0, p1TimerDone:false,
     midStep: 0,                 // 0..3 (7,8,9が開いた枚数)
@@ -677,6 +750,7 @@ function defaultState(){
     candlesLit: [false,false,false,false,false],
     birthdayShown: false,
     missionChecks: { juri:[false,false,false], ryo:[false,false,false] },
+    witnessMissionChecks: { teddy:[false,false], lapin:[false,false], owl:[false,false] }, // 立会人ミッション（名誉スター）
     sound: false,
     prologueStep: 0,
     answerCh: 0, // 0=intro+ch1, 1=ch2, 2=ch3+timeline+faq
@@ -691,7 +765,14 @@ function loadState(){
     const raw = localStorage.getItem(STORAGE_KEY);
     if(!raw) return defaultState();
     const parsed = JSON.parse(raw);
-    return Object.assign(defaultState(), parsed);
+    const base = defaultState();
+    const merged = Object.assign(base, parsed);
+    // ネストしたキャラ別オブジェクトは旧バージョンのデータに新キャラ分のキーが
+    // 無いことがあるため、トップレベルだけでなく1段深くマージして後方互換を保つ
+    merged.secretsOpened = Object.assign(base.secretsOpened, parsed.secretsOpened||{});
+    merged.missionChecks = Object.assign(base.missionChecks, parsed.missionChecks||{});
+    merged.witnessMissionChecks = Object.assign(base.witnessMissionChecks, parsed.witnessMissionChecks||{});
+    return merged;
   }catch(e){
     return defaultState();
   }
@@ -1322,6 +1403,7 @@ RENDERERS.howto = function(root){
       <li>2人ともこのURLを自分のスマホで開く</li>
       <li>相手の画面をのぞかない</li>
       <li>音読パートは交互に読むとたのしい</li>
+      <li>2人であそぶのが基本。3〜5人は立会人として参加できる</li>
     </ul>`;
   root.appendChild(box3);
 
@@ -1338,13 +1420,27 @@ RENDERERS.charselect = function(root){
   }
   root.innerHTML = `<span class="tag">CHARACTER</span><h2 class="section">キャラえらび</h2><p>あなたが遊ぶキャラをえらんでね。</p>`;
   const grid = el('<div class="char-grid"></div>');
-  [["juri","ジュリ","チーターの女の子。街いちばんの俊足で前向き。"],["ryo","リョウ","カエルの発明家。腕はたしか（発明品は9割不発）。"]].forEach(([key,name,desc])=>{
+  [["juri","ジュリ","チーターのおねえさん。街いちばんの俊足で前向き。"],["ryo","リョウセイ","カエルの発明家。腕はたしか（発明品は9割不発）。"]].forEach(([key,name,desc])=>{
     const card = el('<button type="button" class="char-card"></button>');
     card.innerHTML = charIcon(key,64) + `<div><div class="name">${name}</div><div class="desc">${esc(desc)}</div></div>`;
     card.addEventListener("click", ()=>renderCharConfirm(root, key, name));
     grid.appendChild(card);
   });
   root.appendChild(grid);
+
+  const details = el('<details class="accordion-item"></details>');
+  details.innerHTML = `<summary>3人以上であそぶ（立会人） <span class="arrow">▶</span></summary>`;
+  const witnessGrid = el('<div class="char-grid a-body"></div>');
+  ["teddy","lapin","owl"].forEach(key=>{
+    const h = HANDOUT[key];
+    const p = PEOPLE.find(p=>p.icon===key);
+    const card = el('<button type="button" class="char-card"></button>');
+    card.innerHTML = charIcon(key,64) + `<div><div class="name">${esc(h.name)}</div><div class="desc">${esc(p.desc)}</div></div>`;
+    card.addEventListener("click", ()=>renderCharConfirm(root, key, h.name));
+    witnessGrid.appendChild(card);
+  });
+  details.appendChild(witnessGrid);
+  root.appendChild(details);
 };
 
 function renderCharConfirm(root, key, name){
@@ -1352,7 +1448,7 @@ function renderCharConfirm(root, key, name){
   const box = el('<div class="paper confirm-box"></div>');
   box.innerHTML = charIcon(key,96).replace('class="icon"','class="icon" style="margin:0 auto 12px"') +
     `<p style="font-size:19px;font-weight:700;">あなたは<span class="lead">${name}</span>としてあそぶ。<br>まちがいない？</p>
-     <p class="small">確定すると、もう一方のハンドアウトは<br>この端末から一切見られなくなります。</p>`;
+     <p class="small">確定すると、ほかのキャラのハンドアウトは<br>この端末から一切見られなくなります。</p>`;
   root.appendChild(box);
 
   const hold = el('<button type="button" class="holdbtn"><div class="fill"></div><span>1秒長押しで確定</span></button>');
@@ -1448,6 +1544,19 @@ RENDERERS.handout = function(root){
   const h = HANDOUT[state.character];
   root.innerHTML = `<span class="tag">HANDOUT</span><h2 class="section">ハンドアウト：${h.name}</h2>`;
 
+  if(h.isWitness){
+    const introBox = el('<div class="paper"></div>');
+    introBox.innerHTML = `<h3 class="sub">立会人ってなに？</h3>`+mdBlocks(WITNESS_INTRO);
+    root.appendChild(introBox);
+
+    const flowBox = el('<div class="paper"></div>');
+    flowBox.innerHTML = `<h3 class="sub">立会人がいるときの進行の変わりかた</h3>`;
+    const flowUl = document.createElement("ul");
+    WITNESS_FLOW_NOTES.forEach(t=>{ const li=document.createElement("li"); li.innerHTML=mdp(t); flowUl.appendChild(li); });
+    flowBox.appendChild(flowUl);
+    root.appendChild(flowBox);
+  }
+
   const box1 = el('<div class="paper"></div>');
   box1.innerHTML = `<h3 class="sub">あなたはこんなひと</h3>`+mdBlocks(h.iam);
   root.appendChild(box1);
@@ -1486,6 +1595,12 @@ RENDERERS.handout = function(root){
     root.appendChild(box3);
   }
 
+  if(h.acting){
+    const actBox = el('<div class="paper"></div>');
+    actBox.innerHTML = `<h3 class="sub">演じかた</h3>`+mdBlock(h.acting);
+    root.appendChild(actBox);
+  }
+
   const box4 = el('<div class="paper"></div>');
   box4.innerHTML = `<h3 class="sub">あなたのミッション（達成で☆）</h3>`;
   const ol = document.createElement("ol");
@@ -1522,6 +1637,7 @@ function openCardModal(card){
   const overlay = el('<div class="modal-overlay"></div>');
   const sheet = el('<div class="modal-sheet"></div>');
   sheet.innerHTML = `<h3>${esc(card.title)}</h3>` + mdBlock(card.body) +
+    (card.witnessCue ? `<p class="small" style="margin-top:6px;">（この役の立会人がいたら、声に出して読んでもらおう）</p>` : "") +
     `<div class="tane-box">▼はなしあいのタネ：${mdp(card.tane)}</div>`;
   const close = el('<button type="button" class="modal-close">とじる</button>');
   sheet.appendChild(close);
@@ -1609,7 +1725,7 @@ RENDERERS.midreveal = function(root){
   }
 
   if(state.plateAssembled && state.character === "ryo"){
-    root.insertAdjacentHTML("beforeend", `<div class="announce">（リョウへ：ここで話せることが、あるかもしれない）</div>`);
+    root.insertAdjacentHTML("beforeend", `<div class="announce">（リョウセイへ：ここで話せることが、あるかもしれない）</div>`);
   }
 
   const next = el('<button class="btn btn-primary" type="button">つぎへ（第2調査）</button>');
@@ -1802,11 +1918,7 @@ RENDERERS.vote = function(root){
 
   const grid = el('<div class="vote-grid"></div>');
   const myKey = state.character;
-  VOTE_CHOICES.filter(c=>{
-    if(c.key==="juri" && myKey==="juri") return false;
-    if(c.key==="ryo" && myKey==="ryo") return false;
-    return true;
-  }).forEach(choice=>{
+  VOTE_CHOICES.filter(c => c.key !== myKey).forEach(choice=>{
     const card = el('<button type="button" class="vote-card"></button>');
     card.classList.toggle("selected", state.voteChoice===choice.key);
     card.classList.toggle("locked", state.voteLocked);
@@ -2103,13 +2215,30 @@ RENDERERS.letter = function(root){
 RENDERERS.credits = function(root){
   root.innerHTML = `<span class="tag">CREDITS</span><h2 class="section">答えあわせ</h2>`;
 
+  const isWitness = !!(HANDOUT[state.character] && HANDOUT[state.character].isWitness);
+  if(isWitness){
+    renderWitnessCredits(root);
+  } else {
+    renderMainCredits(root);
+  }
+
+  const creditBox = el('<div class="paper center small"></div>');
+  creditBox.innerHTML = `<p>シナリオ・制作：りょうせい ＆ Claude ／ ほしふる街のみんな</p>`;
+  root.appendChild(creditBox);
+
+  const resetBtn = el('<button class="btn btn-ghost" type="button">はじめから</button>');
+  resetBtn.addEventListener("click", confirmAndReset);
+  root.appendChild(resetBtn);
+};
+
+function renderMainCredits(root){
   const box = el('<div class="paper"></div>');
   box.innerHTML = `<h3 class="sub">ジュリのミッション</h3>`;
   root.appendChild(box);
   MISSIONS.juri.forEach((m,i)=>renderMissionItem(box, "juri", i, m));
 
   const box2 = el('<div class="paper"></div>');
-  box2.innerHTML = `<h3 class="sub">リョウのミッション</h3>`;
+  box2.innerHTML = `<h3 class="sub">リョウセイのミッション</h3>`;
   root.appendChild(box2);
   MISSIONS.ryo.forEach((m,i)=>renderMissionItem(box2, "ryo", i, m));
 
@@ -2122,15 +2251,23 @@ RENDERERS.credits = function(root){
     <p style="font-size:32px;font-weight:700;color:var(--accent);">☆ ${total} / 8</p>
     <p style="font-size:22px;font-weight:700;" class="lead">${esc(titleInfo.name)}</p>`;
   root.appendChild(resBox);
+}
 
-  const creditBox = el('<div class="paper center small"></div>');
-  creditBox.innerHTML = `<p>シナリオ・制作：りょうせい ＆ Claude ／ ほしふる街のみんな</p>`;
-  root.appendChild(creditBox);
+function renderWitnessCredits(root){
+  const key = state.character;
+  const missions = WITNESS_MISSIONS[key];
+  const box = el('<div class="paper"></div>');
+  box.innerHTML = `<h3 class="sub">${esc(HANDOUT[key].name)}のミッション</h3>`;
+  root.appendChild(box);
+  missions.forEach((m,i)=>renderWitnessMissionItem(box, key, i, m));
 
-  const resetBtn = el('<button class="btn btn-ghost" type="button">はじめから</button>');
-  resetBtn.addEventListener("click", confirmAndReset);
-  root.appendChild(resetBtn);
-};
+  const total = missions.reduce((s,m,i)=>s+(state.witnessMissionChecks[key][i]?m.stars:0),0);
+  const resBox = el('<div class="paper center"></div>');
+  resBox.innerHTML = `<p class="small">あなたの☆</p>
+    <p style="font-size:32px;font-weight:700;color:var(--accent);">☆ ${total} / ${missions.reduce((s,m)=>s+m.stars,0)}</p>
+    <p style="font-size:22px;font-weight:700;" class="lead">名誉スター</p>`;
+  root.appendChild(resBox);
+}
 
 function renderMissionItem(container, charKey, idx, m){
   const checked = state.missionChecks[charKey][idx];
@@ -2139,6 +2276,19 @@ function renderMissionItem(container, charKey, idx, m){
   item.innerHTML = `<span class="box">${CHECK_SVG}</span><div><div class="stars">${"☆".repeat(m.stars)}</div><div>${mdp(m.text)}</div></div>`;
   item.addEventListener("click", ()=>{
     state.missionChecks[charKey][idx] = !state.missionChecks[charKey][idx];
+    saveState();
+    render();
+  });
+  container.appendChild(item);
+}
+
+function renderWitnessMissionItem(container, charKey, idx, m){
+  const checked = state.witnessMissionChecks[charKey][idx];
+  const item = el('<button type="button" class="mission-item"></button>');
+  item.classList.toggle("checked", checked);
+  item.innerHTML = `<span class="box">${CHECK_SVG}</span><div><div class="stars">${"☆".repeat(m.stars)}</div><div>${mdp(m.text)}</div></div>`;
+  item.addEventListener("click", ()=>{
+    state.witnessMissionChecks[charKey][idx] = !state.witnessMissionChecks[charKey][idx];
     saveState();
     render();
   });
